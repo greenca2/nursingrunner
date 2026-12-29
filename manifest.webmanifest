@@ -1,0 +1,16 @@
+{
+  "name": "Nursing Runner",
+  "short_name": "Nursing Runner",
+  "description": "Practise Council nursing questions by running, dodging and answering through the Nigerian states.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b2230",
+  "theme_color": "#0b2230",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
